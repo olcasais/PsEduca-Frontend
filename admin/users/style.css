@@ -416,12 +416,18 @@ header{
     background-color: #073349da;
 }
 
+.user-management-table-container{
+    width: 100%;
+    overflow-x: auto;
+}
+
 .user-management-table{
     --border-color: #033c5b57;
     width: 100%;
     border-collapse: collapse;
     border: 1px solid var(--border-color);
-
+    table-layout: auto;
+    
     & > thead th,
     & > tbody td{
         border: 1px solid var(--border-color);
@@ -566,8 +572,9 @@ header{
         width: 95%;
     }
 
-    .user-management-table-container{
-        overflow-x: auto;
+    .user-management-table{
+        overflow-x: scroll;
+
     }
 
     /* Fin del CSS de la página */

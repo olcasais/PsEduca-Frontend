@@ -1,0 +1,7 @@
+# Source maps de librerías de terceros
+*.map
+
+# IDE / SO
+.idea/
+.vscode/
+.DS_Store
